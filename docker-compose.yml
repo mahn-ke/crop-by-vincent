@@ -3,7 +3,7 @@ version: "3.8"
 
 services:
   app:
-    image: ghcr.io/mahn-ke/crop-by-vincent:latest@sha256:36931814fc2ba98c16938665039ef2945b59fab4bbb856d28c10a737e0c5e37a
+    image: ghcr.io/mahn-ke/crop-by-vincent:latest@sha256:f3109150b890acb5f6cf62daff46054eefeae571b16847888d97983672b2c69a
     restart: on-failure:5
     environment:
       - PORT=3000
